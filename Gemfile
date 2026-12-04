@@ -4,5 +4,6 @@ source "https://rubygems.org"
 
 # gem "rails"
 
-gem "sheets_v4", "~> 0.10.3"
+gem "google-apis-sheets_v4", "~> 0.51"
+gem "googleauth", "~> 1.17"
 gem "csv"
